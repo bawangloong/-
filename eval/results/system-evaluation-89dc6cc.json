@@ -1,0 +1,1404 @@
+{
+  "kind": "system-evaluation",
+  "is_system_measurement": true,
+  "definitions": "eval/README.md",
+  "iou_threshold": 0.5,
+  "n_images": 17,
+  "n_errors": 0,
+  "n_gt_plates": 19,
+  "n_pred_plates": 20,
+  "plate_presence": {
+    "correct": 14,
+    "total": 17,
+    "accuracy": 0.8235294117647058
+  },
+  "localization": {
+    "tp": 15,
+    "fp": 5,
+    "fn": 4,
+    "precision": 0.75,
+    "recall": 0.7894736842105263,
+    "iou_threshold": 0.5
+  },
+  "color": {
+    "correct": 14,
+    "total": 15,
+    "accuracy": 0.9333333333333333,
+    "label_set": [
+      "blue",
+      "yellow",
+      "green",
+      "white",
+      "black",
+      "unknown"
+    ]
+  },
+  "char_count": {
+    "correct": 15,
+    "total": 15,
+    "accuracy": 1.0
+  },
+  "character": {
+    "on_hits": {
+      "correct": 108,
+      "total": 108,
+      "accuracy": 1.0
+    },
+    "end_to_end": {
+      "correct": 108,
+      "total": 115,
+      "accuracy": 0.9391304347826087
+    }
+  },
+  "full_plate": {
+    "on_hits": {
+      "correct": 15,
+      "total": 15,
+      "accuracy": 1.0
+    },
+    "end_to_end": {
+      "correct": 15,
+      "total": 16,
+      "accuracy": 0.9375
+    }
+  },
+  "runtime": {
+    "n_timed": 17,
+    "total_s": 3.9679855730009876,
+    "mean_s": 0.23341091605888162,
+    "median_s": 0.14940813700013678,
+    "p95_s": 1.1796744610001042,
+    "timer": "time.perf_counter around one pipeline.run(image_path) call per image"
+  },
+  "images": [
+    {
+      "image_id": "val_ccpd_0",
+      "presence_correct": true,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0
+    },
+    {
+      "image_id": "val_diplomatic",
+      "presence_correct": false,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    {
+      "image_id": "val_yellow_bike",
+      "presence_correct": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "image_id": "val_green_shanghai",
+      "presence_correct": true,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0
+    },
+    {
+      "image_id": "val_multi_hk",
+      "presence_correct": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 1
+    },
+    {
+      "image_id": "val_military_glare",
+      "presence_correct": true,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0
+    },
+    {
+      "image_id": "val_blur_california",
+      "presence_correct": false,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    {
+      "image_id": "val_empty_aerial",
+      "presence_correct": false,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0
+    },
+    {
+      "image_id": "fin_ccpd_1",
+      "presence_correct": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "image_id": "fin_ccpd_4",
+      "presence_correct": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "image_id": "fin_green_rickshaw",
+      "presence_correct": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "image_id": "fin_yellow_shaanxi",
+      "presence_correct": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "image_id": "fin_military_hg",
+      "presence_correct": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "image_id": "fin_diplomatic",
+      "presence_correct": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "image_id": "fin_green_large",
+      "presence_correct": true,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "image_id": "fin_blur_motorcycle",
+      "presence_correct": true,
+      "tp": 0,
+      "fp": 1,
+      "fn": 1
+    },
+    {
+      "image_id": "fin_empty_lot",
+      "presence_correct": true,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    }
+  ],
+  "splits": [
+    "validation",
+    "final_test"
+  ],
+  "pipeline": "/tmp/plate-pipeline-89dc6cc/pipeline.py",
+  "manifest": "/agent/repos/-/data/splits/manifest.json",
+  "traces": [
+    {
+      "image_id": "val_ccpd_0",
+      "split": "validation",
+      "relative_path": "data/raw/validation/ccpd_demo_0.jpg",
+      "elapsed_s": 1.1796744610001042,
+      "has_plate": true,
+      "pred_count": 2,
+      "presence_correct": true,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "error_code": null,
+      "warnings": [],
+      "plates": [
+        {
+          "plate_id": "p1",
+          "recognition_item": true,
+          "expected": {
+            "box": {
+              "x": 240,
+              "y": 490,
+              "w": 240,
+              "h": 100
+            },
+            "number": "皖A195K9",
+            "color": "blue",
+            "char_count": 7
+          },
+          "actual": {
+            "box": {
+              "x": 272,
+              "y": 487,
+              "w": 222,
+              "h": 107
+            },
+            "iou": 0.7716850931216146,
+            "number": "皖A195K9",
+            "color": "blue",
+            "char_count": 7,
+            "source": "a_module",
+            "status": "ok",
+            "segmentation_status": "ok",
+            "recognition_status": "needs_review"
+          }
+        }
+      ],
+      "failures": [
+        {
+          "image_id": "val_ccpd_0",
+          "split": "validation",
+          "item": "定位误检",
+          "expected": "无对应标注框",
+          "actual": {
+            "x": 76,
+            "y": 0,
+            "w": 156,
+            "h": 79
+          },
+          "module": "检测",
+          "evidence": "source=a_module",
+          "recognition_item": false
+        }
+      ]
+    },
+    {
+      "image_id": "val_diplomatic",
+      "split": "validation",
+      "relative_path": "data/raw/validation/diplomatic_127.jpg",
+      "elapsed_s": 0.07689108100021258,
+      "has_plate": true,
+      "pred_count": 0,
+      "presence_correct": false,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "error_code": "no_plate",
+      "warnings": [],
+      "plates": [
+        {
+          "plate_id": "p1",
+          "recognition_item": true,
+          "expected": {
+            "box": {
+              "x": 400,
+              "y": 340,
+              "w": 560,
+              "h": 210
+            },
+            "number": "127002使",
+            "color": "black",
+            "char_count": 7
+          },
+          "actual": null
+        }
+      ],
+      "failures": [
+        {
+          "image_id": "val_diplomatic",
+          "split": "validation",
+          "item": "车牌是否存在",
+          "expected": true,
+          "actual": false,
+          "module": "检测",
+          "evidence": "未检测到车牌",
+          "recognition_item": false
+        },
+        {
+          "image_id": "val_diplomatic",
+          "split": "validation",
+          "item": "定位",
+          "expected": {
+            "x": 400,
+            "y": 340,
+            "w": 560,
+            "h": 210
+          },
+          "actual": "未配上",
+          "module": "检测",
+          "evidence": "未检测到车牌",
+          "recognition_item": false
+        },
+        {
+          "image_id": "val_diplomatic",
+          "split": "validation",
+          "item": "整牌（端到端）",
+          "expected": "127002使",
+          "actual": "",
+          "module": "检测",
+          "evidence": "没有配上的预测框，端到端整牌算错；不进入定位命中后的识别率。 未检测到车牌",
+          "recognition_item": true
+        }
+      ]
+    },
+    {
+      "image_id": "val_yellow_bike",
+      "split": "validation",
+      "relative_path": "data/raw/validation/yellow_bike.jpg",
+      "elapsed_s": 0.06929297100032272,
+      "has_plate": true,
+      "pred_count": 1,
+      "presence_correct": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "error_code": null,
+      "warnings": [],
+      "plates": [
+        {
+          "plate_id": "p1",
+          "recognition_item": true,
+          "expected": {
+            "box": {
+              "x": 390,
+              "y": 300,
+              "w": 680,
+              "h": 620
+            },
+            "number": "京东城0003934",
+            "color": "yellow",
+            "char_count": 10
+          },
+          "actual": {
+            "box": {
+              "x": 446,
+              "y": 307,
+              "w": 615,
+              "h": 619
+            },
+            "iou": 0.8864421923863717,
+            "number": "京东城0003934",
+            "color": "yellow",
+            "char_count": 10,
+            "source": "a_module",
+            "status": "ok",
+            "segmentation_status": "count_abnormal",
+            "recognition_status": "ok"
+          }
+        }
+      ],
+      "failures": []
+    },
+    {
+      "image_id": "val_green_shanghai",
+      "split": "validation",
+      "relative_path": "data/raw/validation/green_shanghai.jpg",
+      "elapsed_s": 0.3080153730006714,
+      "has_plate": true,
+      "pred_count": 2,
+      "presence_correct": true,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "error_code": null,
+      "warnings": [],
+      "plates": [
+        {
+          "plate_id": "p1",
+          "recognition_item": true,
+          "expected": {
+            "box": {
+              "x": 400,
+              "y": 600,
+              "w": 430,
+              "h": 160
+            },
+            "number": "沪AF22933",
+            "color": "green",
+            "char_count": 8
+          },
+          "actual": {
+            "box": {
+              "x": 486,
+              "y": 576,
+              "w": 470,
+              "h": 190
+            },
+            "iou": 0.534057830390064,
+            "number": "沪AF22933",
+            "color": "green",
+            "char_count": 8,
+            "source": "a_module",
+            "status": "ok",
+            "segmentation_status": "ok",
+            "recognition_status": "ok"
+          }
+        }
+      ],
+      "failures": [
+        {
+          "image_id": "val_green_shanghai",
+          "split": "validation",
+          "item": "定位误检",
+          "expected": "无对应标注框",
+          "actual": {
+            "x": 1248,
+            "y": 442,
+            "w": 152,
+            "h": 95
+          },
+          "module": "检测",
+          "evidence": "source=a_module",
+          "recognition_item": false
+        }
+      ]
+    },
+    {
+      "image_id": "val_multi_hk",
+      "split": "validation",
+      "relative_path": "data/raw/validation/multi_hk.jpg",
+      "elapsed_s": 0.5984267559997534,
+      "has_plate": true,
+      "pred_count": 3,
+      "presence_correct": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "error_code": null,
+      "warnings": [],
+      "plates": [
+        {
+          "plate_id": "p1",
+          "recognition_item": true,
+          "expected": {
+            "box": {
+              "x": 600,
+              "y": 540,
+              "w": 300,
+              "h": 95
+            },
+            "number": "粤ZC839澳",
+            "color": "white",
+            "char_count": 7
+          },
+          "actual": {
+            "box": {
+              "x": 601,
+              "y": 533,
+              "w": 329,
+              "h": 124
+            },
+            "iou": 0.6946516348340711,
+            "number": "粤ZC839澳",
+            "color": "black",
+            "char_count": 7,
+            "source": "a_module",
+            "status": "ok",
+            "segmentation_status": "ok",
+            "recognition_status": "ok"
+          }
+        },
+        {
+          "plate_id": "p2",
+          "recognition_item": true,
+          "expected": {
+            "box": {
+              "x": 610,
+              "y": 625,
+              "w": 285,
+              "h": 57
+            },
+            "number": "MJ2882",
+            "color": "yellow",
+            "char_count": 6
+          },
+          "actual": {
+            "box": {
+              "x": 596,
+              "y": 618,
+              "w": 296,
+              "h": 74
+            },
+            "iou": 0.728154020385051,
+            "number": "MJ2882",
+            "color": "yellow",
+            "char_count": 6,
+            "source": "a_module",
+            "status": "ok",
+            "segmentation_status": "count_abnormal",
+            "recognition_status": "needs_review"
+          }
+        },
+        {
+          "plate_id": "p3",
+          "recognition_item": true,
+          "expected": {
+            "box": {
+              "x": 590,
+              "y": 675,
+              "w": 310,
+              "h": 75
+            },
+            "number": "ZM1433",
+            "color": "yellow",
+            "char_count": 6
+          },
+          "actual": {
+            "box": {
+              "x": 579,
+              "y": 679,
+              "w": 338,
+              "h": 72
+            },
+            "iou": 0.8605724116359087,
+            "number": "ZM1433",
+            "color": "yellow",
+            "char_count": 6,
+            "source": "a_module",
+            "status": "ok",
+            "segmentation_status": "count_abnormal",
+            "recognition_status": "ok"
+          }
+        },
+        {
+          "plate_id": "p4",
+          "recognition_item": false,
+          "expected": {
+            "box": {
+              "x": 1260,
+              "y": 455,
+              "w": 140,
+              "h": 100
+            },
+            "number": "",
+            "color": "white",
+            "char_count": 0
+          },
+          "actual": null
+        }
+      ],
+      "failures": [
+        {
+          "image_id": "val_multi_hk",
+          "split": "validation",
+          "item": "颜色",
+          "expected": "white",
+          "actual": "black",
+          "module": "颜色（B）",
+          "evidence": "color=black",
+          "recognition_item": false
+        },
+        {
+          "image_id": "val_multi_hk",
+          "split": "validation",
+          "item": "定位",
+          "expected": {
+            "x": 1260,
+            "y": 455,
+            "w": 140,
+            "h": 100
+          },
+          "actual": "未配上",
+          "module": null,
+          "evidence": "",
+          "recognition_item": false
+        }
+      ]
+    },
+    {
+      "image_id": "val_military_glare",
+      "split": "validation",
+      "relative_path": "data/raw/validation/military_glare.jpg",
+      "elapsed_s": 0.33653583799969056,
+      "has_plate": true,
+      "pred_count": 2,
+      "presence_correct": true,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "error_code": null,
+      "warnings": [],
+      "plates": [
+        {
+          "plate_id": "p1",
+          "recognition_item": true,
+          "expected": {
+            "box": {
+              "x": 500,
+              "y": 760,
+              "w": 400,
+              "h": 140
+            },
+            "number": "VA01940",
+            "color": "white",
+            "char_count": 7
+          },
+          "actual": {
+            "box": {
+              "x": 584,
+              "y": 788,
+              "w": 330,
+              "h": 100
+            },
+            "iou": 0.5505226480836237,
+            "number": "VA01940",
+            "color": "white",
+            "char_count": 7,
+            "source": "a_module",
+            "status": "ok",
+            "segmentation_status": "ok",
+            "recognition_status": "ok"
+          }
+        }
+      ],
+      "failures": [
+        {
+          "image_id": "val_military_glare",
+          "split": "validation",
+          "item": "定位误检",
+          "expected": "无对应标注框",
+          "actual": {
+            "x": 951,
+            "y": 0,
+            "w": 449,
+            "h": 110
+          },
+          "module": "检测",
+          "evidence": "source=a_module",
+          "recognition_item": false
+        }
+      ]
+    },
+    {
+      "image_id": "val_blur_california",
+      "split": "validation",
+      "relative_path": "data/raw/validation/blur_california.jpg",
+      "elapsed_s": 0.002535917001296184,
+      "has_plate": true,
+      "pred_count": 0,
+      "presence_correct": false,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "error_code": "no_plate",
+      "warnings": [],
+      "plates": [
+        {
+          "plate_id": "p1",
+          "recognition_item": false,
+          "expected": {
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 327,
+              "h": 75
+            },
+            "number": "",
+            "color": "white",
+            "char_count": 7
+          },
+          "actual": null
+        }
+      ],
+      "failures": [
+        {
+          "image_id": "val_blur_california",
+          "split": "validation",
+          "item": "车牌是否存在",
+          "expected": true,
+          "actual": false,
+          "module": "检测",
+          "evidence": "未检测到车牌",
+          "recognition_item": false
+        },
+        {
+          "image_id": "val_blur_california",
+          "split": "validation",
+          "item": "定位",
+          "expected": {
+            "x": 0,
+            "y": 0,
+            "w": 327,
+            "h": 75
+          },
+          "actual": "未配上",
+          "module": "检测",
+          "evidence": "未检测到车牌",
+          "recognition_item": false
+        }
+      ]
+    },
+    {
+      "image_id": "val_empty_aerial",
+      "split": "validation",
+      "relative_path": "data/raw/validation/empty_aerial.jpg",
+      "elapsed_s": 0.14940813700013678,
+      "has_plate": false,
+      "pred_count": 1,
+      "presence_correct": false,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "error_code": null,
+      "warnings": [],
+      "plates": [],
+      "failures": [
+        {
+          "image_id": "val_empty_aerial",
+          "split": "validation",
+          "item": "车牌是否存在",
+          "expected": false,
+          "actual": true,
+          "module": "检测",
+          "evidence": "source=a_module",
+          "recognition_item": false
+        },
+        {
+          "image_id": "val_empty_aerial",
+          "split": "validation",
+          "item": "定位误检",
+          "expected": "无对应标注框",
+          "actual": {
+            "x": 0,
+            "y": 0,
+            "w": 142,
+            "h": 43
+          },
+          "module": "检测",
+          "evidence": "source=a_module",
+          "recognition_item": false
+        }
+      ]
+    },
+    {
+      "image_id": "fin_ccpd_1",
+      "split": "final_test",
+      "relative_path": "data/raw/final_test/ccpd_demo_1.jpg",
+      "elapsed_s": 0.09464832300000126,
+      "has_plate": true,
+      "pred_count": 1,
+      "presence_correct": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "error_code": null,
+      "warnings": [],
+      "plates": [
+        {
+          "plate_id": "p1",
+          "recognition_item": true,
+          "expected": {
+            "box": {
+              "x": 180,
+              "y": 490,
+              "w": 230,
+              "h": 100
+            },
+            "number": "皖AUJ299",
+            "color": "blue",
+            "char_count": 7
+          },
+          "actual": {
+            "box": {
+              "x": 191,
+              "y": 500,
+              "w": 222,
+              "h": 121
+            },
+            "iou": 0.6536879808967896,
+            "number": "皖AUJ299",
+            "color": "blue",
+            "char_count": 7,
+            "source": "a_module",
+            "status": "ok",
+            "segmentation_status": "ok",
+            "recognition_status": "needs_review"
+          }
+        }
+      ],
+      "failures": []
+    },
+    {
+      "image_id": "fin_ccpd_4",
+      "split": "final_test",
+      "relative_path": "data/raw/final_test/ccpd_demo_4.jpg",
+      "elapsed_s": 0.10659469199890736,
+      "has_plate": true,
+      "pred_count": 1,
+      "presence_correct": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "error_code": null,
+      "warnings": [],
+      "plates": [
+        {
+          "plate_id": "p1",
+          "recognition_item": true,
+          "expected": {
+            "box": {
+              "x": 170,
+              "y": 480,
+              "w": 240,
+              "h": 90
+            },
+            "number": "皖A256R2",
+            "color": "blue",
+            "char_count": 7
+          },
+          "actual": {
+            "box": {
+              "x": 185,
+              "y": 470,
+              "w": 236,
+              "h": 123
+            },
+            "iou": 0.666600829547699,
+            "number": "皖A256R2",
+            "color": "blue",
+            "char_count": 7,
+            "source": "a_module",
+            "status": "ok",
+            "segmentation_status": "ok",
+            "recognition_status": "needs_review"
+          }
+        }
+      ],
+      "failures": []
+    },
+    {
+      "image_id": "fin_green_rickshaw",
+      "split": "final_test",
+      "relative_path": "data/raw/final_test/green_rickshaw.jpg",
+      "elapsed_s": 0.18301989499923366,
+      "has_plate": true,
+      "pred_count": 1,
+      "presence_correct": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "error_code": null,
+      "warnings": [],
+      "plates": [
+        {
+          "plate_id": "p1",
+          "recognition_item": true,
+          "expected": {
+            "box": {
+              "x": 130,
+              "y": 240,
+              "w": 1160,
+              "h": 490
+            },
+            "number": "西城0414",
+            "color": "green",
+            "char_count": 6
+          },
+          "actual": {
+            "box": {
+              "x": 57,
+              "y": 176,
+              "w": 1338,
+              "h": 571
+            },
+            "iou": 0.7439810051858774,
+            "number": "西城0414",
+            "color": "green",
+            "char_count": 6,
+            "source": "a_module",
+            "status": "ok",
+            "segmentation_status": "count_abnormal",
+            "recognition_status": "ok"
+          }
+        }
+      ],
+      "failures": []
+    },
+    {
+      "image_id": "fin_yellow_shaanxi",
+      "split": "final_test",
+      "relative_path": "data/raw/final_test/yellow_shaanxi.jpg",
+      "elapsed_s": 0.12035493799885444,
+      "has_plate": true,
+      "pred_count": 1,
+      "presence_correct": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "error_code": null,
+      "warnings": [],
+      "plates": [
+        {
+          "plate_id": "p1",
+          "recognition_item": true,
+          "expected": {
+            "box": {
+              "x": 160,
+              "y": 220,
+              "w": 1080,
+              "h": 610
+            },
+            "number": "陕AA9087",
+            "color": "yellow",
+            "char_count": 7
+          },
+          "actual": {
+            "box": {
+              "x": 120,
+              "y": 200,
+              "w": 1228,
+              "h": 670
+            },
+            "iou": 0.8007195293888862,
+            "number": "陕AA9087",
+            "color": "yellow",
+            "char_count": 7,
+            "source": "a_module",
+            "status": "ok",
+            "segmentation_status": "ok",
+            "recognition_status": "needs_review"
+          }
+        }
+      ],
+      "failures": []
+    },
+    {
+      "image_id": "fin_military_hg",
+      "split": "final_test",
+      "relative_path": "data/raw/final_test/military_hg.jpg",
+      "elapsed_s": 0.136697534000632,
+      "has_plate": true,
+      "pred_count": 1,
+      "presence_correct": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "error_code": null,
+      "warnings": [],
+      "plates": [
+        {
+          "plate_id": "p1",
+          "recognition_item": true,
+          "expected": {
+            "box": {
+              "x": 8,
+              "y": 6,
+              "w": 1384,
+              "h": 395
+            },
+            "number": "HG05015",
+            "color": "white",
+            "char_count": 7
+          },
+          "actual": {
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 1400,
+              "h": 407
+            },
+            "iou": 0.9594243594243594,
+            "number": "HG05015",
+            "color": "white",
+            "char_count": 7,
+            "source": "a_module",
+            "status": "ok",
+            "segmentation_status": "ok",
+            "recognition_status": "ok"
+          }
+        }
+      ],
+      "failures": []
+    },
+    {
+      "image_id": "fin_diplomatic",
+      "split": "final_test",
+      "relative_path": "data/raw/final_test/diplomatic_132.jpg",
+      "elapsed_s": 0.16959519400006684,
+      "has_plate": true,
+      "pred_count": 1,
+      "presence_correct": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "error_code": null,
+      "warnings": [],
+      "plates": [
+        {
+          "plate_id": "p1",
+          "recognition_item": true,
+          "expected": {
+            "box": {
+              "x": 10,
+              "y": 8,
+              "w": 1380,
+              "h": 464
+            },
+            "number": "使132003",
+            "color": "black",
+            "char_count": 7
+          },
+          "actual": {
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 1400,
+              "h": 480
+            },
+            "iou": 0.9528571428571428,
+            "number": "使132003",
+            "color": "black",
+            "char_count": 7,
+            "source": "a_module",
+            "status": "ok",
+            "segmentation_status": "ok",
+            "recognition_status": "needs_review"
+          }
+        }
+      ],
+      "failures": []
+    },
+    {
+      "image_id": "fin_green_large",
+      "split": "final_test",
+      "relative_path": "data/raw/final_test/green_large_diagram.jpg",
+      "elapsed_s": 0.1617026080002688,
+      "has_plate": true,
+      "pred_count": 2,
+      "presence_correct": true,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "error_code": null,
+      "warnings": [],
+      "plates": [
+        {
+          "plate_id": "p1",
+          "recognition_item": true,
+          "expected": {
+            "box": {
+              "x": 4,
+              "y": 2,
+              "w": 392,
+              "h": 118
+            },
+            "number": "粤B12345D",
+            "color": "green",
+            "char_count": 8
+          },
+          "actual": {
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 400,
+              "h": 132
+            },
+            "iou": 0.8760606060606061,
+            "number": "粤B12345D",
+            "color": "green",
+            "char_count": 8,
+            "source": "a_module",
+            "status": "ok",
+            "segmentation_status": "ok",
+            "recognition_status": "needs_review"
+          }
+        },
+        {
+          "plate_id": "p2",
+          "recognition_item": true,
+          "expected": {
+            "box": {
+              "x": 4,
+              "y": 128,
+              "w": 392,
+              "h": 118
+            },
+            "number": "粤B12345F",
+            "color": "green",
+            "char_count": 8
+          },
+          "actual": {
+            "box": {
+              "x": 0,
+              "y": 121,
+              "w": 400,
+              "h": 129
+            },
+            "iou": 0.8964341085271318,
+            "number": "粤B12345F",
+            "color": "green",
+            "char_count": 8,
+            "source": "a_module",
+            "status": "ok",
+            "segmentation_status": "ok",
+            "recognition_status": "ok"
+          }
+        }
+      ],
+      "failures": []
+    },
+    {
+      "image_id": "fin_blur_motorcycle",
+      "split": "final_test",
+      "relative_path": "data/raw/final_test/blur_motorcycle.jpg",
+      "elapsed_s": 0.20786952600064978,
+      "has_plate": true,
+      "pred_count": 1,
+      "presence_correct": true,
+      "tp": 0,
+      "fp": 1,
+      "fn": 1,
+      "error_code": null,
+      "warnings": [],
+      "plates": [
+        {
+          "plate_id": "p1",
+          "recognition_item": false,
+          "expected": {
+            "box": {
+              "x": 70,
+              "y": 720,
+              "w": 130,
+              "h": 100
+            },
+            "number": "",
+            "color": "white",
+            "char_count": 0
+          },
+          "actual": null
+        }
+      ],
+      "failures": [
+        {
+          "image_id": "fin_blur_motorcycle",
+          "split": "final_test",
+          "item": "定位",
+          "expected": {
+            "x": 70,
+            "y": 720,
+            "w": 130,
+            "h": 100
+          },
+          "actual": "未配上",
+          "module": null,
+          "evidence": "",
+          "recognition_item": false
+        },
+        {
+          "image_id": "fin_blur_motorcycle",
+          "split": "final_test",
+          "item": "定位误检",
+          "expected": "无对应标注框",
+          "actual": {
+            "x": 238,
+            "y": 404,
+            "w": 95,
+            "h": 35
+          },
+          "module": "检测",
+          "evidence": "source=a_module",
+          "recognition_item": false
+        }
+      ]
+    },
+    {
+      "image_id": "fin_empty_lot",
+      "split": "final_test",
+      "relative_path": "data/raw/final_test/empty_chelungpu.jpg",
+      "elapsed_s": 0.06672232900018571,
+      "has_plate": false,
+      "pred_count": 0,
+      "presence_correct": true,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "error_code": "no_plate",
+      "warnings": [],
+      "plates": [],
+      "failures": []
+    }
+  ],
+  "failures": [
+    {
+      "image_id": "val_ccpd_0",
+      "split": "validation",
+      "item": "定位误检",
+      "expected": "无对应标注框",
+      "actual": {
+        "x": 76,
+        "y": 0,
+        "w": 156,
+        "h": 79
+      },
+      "module": "检测",
+      "evidence": "source=a_module",
+      "recognition_item": false
+    },
+    {
+      "image_id": "val_diplomatic",
+      "split": "validation",
+      "item": "车牌是否存在",
+      "expected": true,
+      "actual": false,
+      "module": "检测",
+      "evidence": "未检测到车牌",
+      "recognition_item": false
+    },
+    {
+      "image_id": "val_diplomatic",
+      "split": "validation",
+      "item": "定位",
+      "expected": {
+        "x": 400,
+        "y": 340,
+        "w": 560,
+        "h": 210
+      },
+      "actual": "未配上",
+      "module": "检测",
+      "evidence": "未检测到车牌",
+      "recognition_item": false
+    },
+    {
+      "image_id": "val_diplomatic",
+      "split": "validation",
+      "item": "整牌（端到端）",
+      "expected": "127002使",
+      "actual": "",
+      "module": "检测",
+      "evidence": "没有配上的预测框，端到端整牌算错；不进入定位命中后的识别率。 未检测到车牌",
+      "recognition_item": true
+    },
+    {
+      "image_id": "val_green_shanghai",
+      "split": "validation",
+      "item": "定位误检",
+      "expected": "无对应标注框",
+      "actual": {
+        "x": 1248,
+        "y": 442,
+        "w": 152,
+        "h": 95
+      },
+      "module": "检测",
+      "evidence": "source=a_module",
+      "recognition_item": false
+    },
+    {
+      "image_id": "val_multi_hk",
+      "split": "validation",
+      "item": "颜色",
+      "expected": "white",
+      "actual": "black",
+      "module": "颜色（B）",
+      "evidence": "color=black",
+      "recognition_item": false
+    },
+    {
+      "image_id": "val_multi_hk",
+      "split": "validation",
+      "item": "定位",
+      "expected": {
+        "x": 1260,
+        "y": 455,
+        "w": 140,
+        "h": 100
+      },
+      "actual": "未配上",
+      "module": null,
+      "evidence": "",
+      "recognition_item": false
+    },
+    {
+      "image_id": "val_military_glare",
+      "split": "validation",
+      "item": "定位误检",
+      "expected": "无对应标注框",
+      "actual": {
+        "x": 951,
+        "y": 0,
+        "w": 449,
+        "h": 110
+      },
+      "module": "检测",
+      "evidence": "source=a_module",
+      "recognition_item": false
+    },
+    {
+      "image_id": "val_blur_california",
+      "split": "validation",
+      "item": "车牌是否存在",
+      "expected": true,
+      "actual": false,
+      "module": "检测",
+      "evidence": "未检测到车牌",
+      "recognition_item": false
+    },
+    {
+      "image_id": "val_blur_california",
+      "split": "validation",
+      "item": "定位",
+      "expected": {
+        "x": 0,
+        "y": 0,
+        "w": 327,
+        "h": 75
+      },
+      "actual": "未配上",
+      "module": "检测",
+      "evidence": "未检测到车牌",
+      "recognition_item": false
+    },
+    {
+      "image_id": "val_empty_aerial",
+      "split": "validation",
+      "item": "车牌是否存在",
+      "expected": false,
+      "actual": true,
+      "module": "检测",
+      "evidence": "source=a_module",
+      "recognition_item": false
+    },
+    {
+      "image_id": "val_empty_aerial",
+      "split": "validation",
+      "item": "定位误检",
+      "expected": "无对应标注框",
+      "actual": {
+        "x": 0,
+        "y": 0,
+        "w": 142,
+        "h": 43
+      },
+      "module": "检测",
+      "evidence": "source=a_module",
+      "recognition_item": false
+    },
+    {
+      "image_id": "fin_blur_motorcycle",
+      "split": "final_test",
+      "item": "定位",
+      "expected": {
+        "x": 70,
+        "y": 720,
+        "w": 130,
+        "h": 100
+      },
+      "actual": "未配上",
+      "module": null,
+      "evidence": "",
+      "recognition_item": false
+    },
+    {
+      "image_id": "fin_blur_motorcycle",
+      "split": "final_test",
+      "item": "定位误检",
+      "expected": "无对应标注框",
+      "actual": {
+        "x": 238,
+        "y": 404,
+        "w": 95,
+        "h": 35
+      },
+      "module": "检测",
+      "evidence": "source=a_module",
+      "recognition_item": false
+    }
+  ],
+  "recognition_note": "号码归一化后为空的标注不参与逐字和整牌。夹具分数和 8 张合成样本不在本次结果里。",
+  "run_label": "later-run",
+  "replaces_previous_result": false,
+  "previous_result": "eval/results/system-evaluation.json",
+  "pipeline_commit": "89dc6cc259fc2db5c99e90f1289a4edc1b29badd",
+  "pipeline_note": "这是后来的一次运行，不替换 system-evaluation.json，也不改第一次的 0/16。流水线是 plate-recognition-submit 的 89dc6cc。清单和标注没有改。指标来自这次 evaluate.py。"
+}
